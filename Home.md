@@ -1,0 +1,1 @@
+Cyber ethics is the field of restraining common people from accidentally infringing on the rights of other, innocent, common people for the sake of ethics.
